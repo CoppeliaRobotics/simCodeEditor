@@ -1,3 +1,5 @@
+import 'sim-2'
+
 function sysCall_contact(inData)
     -- Will objects with inData.handle1 and inData.handle2 respond to dynamic collision?
     local retData = {}

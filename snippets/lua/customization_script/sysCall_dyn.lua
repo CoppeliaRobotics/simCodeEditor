@@ -1,3 +1,5 @@
+import 'sim-2'
+
 function sysCall_dyn(inData)
     -- This function gets called often, so it might slow down the simulation
     --     (this is called twice at each dynamic simulation step)

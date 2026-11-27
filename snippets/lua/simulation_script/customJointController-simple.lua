@@ -1,8 +1,9 @@
 -- Make sure the joint is dynamically enabled, in 'custom' control mode, and the following script is parented to it
 -- Value are adjusted for a 1kg mass attached to a revolute joint at a distance of 1m in the joint's x or y direction
 
+import 'sim-2'
+
 function sysCall_init()
-    sim = require('sim-2')
     joint = sim.self:getObject('..')
 
     -- Desired control mode ('position', 'velocity', 'force' or 'spring'):

@@ -1,4 +1,4 @@
--- using sim-2
+import 'sim-2'
 
 function sysCall_joint(inData)
     -- inData.mode : sim.jointmode_kinematic or sim.jointmode_dynamic

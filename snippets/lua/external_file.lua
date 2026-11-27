@@ -3,6 +3,10 @@
 -- use the require-directive, e.g.:
 require 'myExternalFile'
 
+-- or
+
+import 'myExternalFile'
+
 -- Above will look for <CoppeliaSim executable path>/myExternalFile.lua or
 -- <CoppeliaSim executable path>/lua/myExternalFile.lua
 -- (the file can be opened in this editor with the popup menu over

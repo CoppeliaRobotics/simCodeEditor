@@ -6,6 +6,8 @@
 -- use the require-directive, e.g.:
 --
 -- require 'myExternalFile'
+-- or
+-- import 'myExternalFile'
 --
 -- Above will look for <CoppeliaSim executable path>/myExternalFile.lua or
 -- <CoppeliaSim executable path>/lua/myExternalFile.lua
@@ -16,7 +18,7 @@
 -- Make sure you read the section on "Accessing scene objects programmatically"
 -- For instance, if you wish to retrieve the handle of a scene object, use following instruction:
 --
--- sim = require('sim-2')
+-- import 'sim-2'
 -- object = sim.self:getObject('./sceneObjectName') -- searches in the scene object hierarchy
 --
 -- Refer to the user manual and the code snippets, for additional details and infos about

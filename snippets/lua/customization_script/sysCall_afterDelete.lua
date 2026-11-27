@@ -1,4 +1,4 @@
--- using sim-2
+import 'sim-2'
 
 function sysCall_afterDelete(inData)
     -- After one or several objects were deleted. Can be reentrant

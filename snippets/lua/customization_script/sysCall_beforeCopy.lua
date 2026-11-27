@@ -1,4 +1,4 @@
--- using sim-2
+import 'sim-2'
 
 function sysCall_beforeCopy(inData)
     -- Before one or several objects will be copied. Can be reentrant

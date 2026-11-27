@@ -1,4 +1,4 @@
--- using sim-2
+import 'sim-2'
 
 function sysCall_trigger(inData)
     -- Called when the attached vision sensor, proximity sensor or force sensor is triggered

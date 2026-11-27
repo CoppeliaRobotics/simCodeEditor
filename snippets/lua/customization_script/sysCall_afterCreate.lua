@@ -1,4 +1,4 @@
--- using sim-2
+import 'sim-2'
 
 function sysCall_afterCreate(inData)
     -- After one or several objects were created. Can be reentrant

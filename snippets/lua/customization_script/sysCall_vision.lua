@@ -1,4 +1,4 @@
--- using sim-2
+import 'sim-2'
 
 function sysCall_vision(inData)
     -- Can be used for image processing.

@@ -1,3 +1,5 @@
+import 'sim-2'
+
 function sysCall_beforeMainScript()
     -- Called before the main script is run.
     -- Can be used to step a simulation in a custom manner.
