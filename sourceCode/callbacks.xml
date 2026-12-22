@@ -16,7 +16,7 @@
             <param name="text" type="string">
                 <description>final text</description>
             </param>
-            <param name="positionAndSize" type="table" item-type="int" default="{}">
+            <param name="positionAndSize" type="int[4]">
                 <description>position and size of the editor window</description>
             </param>
         </return>
@@ -80,7 +80,7 @@
             <param name="text" type="string">
                 <description>current text</description>
             </param>
-            <param name="positionAndSize" type="table" item-type="int" default="{}">
+            <param name="positionAndSize" type="int[4]">
                 <description>position and size of the editor window</description>
             </param>
         </return>
@@ -106,7 +106,7 @@
             </param>
         </params>
         <return>
-            <param name="positionAndSize" type="table" item-type="int" default="{}">
+            <param name="positionAndSize" type="int[4]">
                 <description>position and size of the editor window</description>
             </param>
         </return>

@@ -80,7 +80,7 @@ public:
         sim->openModal(QString::fromStdString(in->initText), QString::fromStdString(in->properties), text, &positionAndSize[0]);
         out->text = text.toStdString();
         for(int i = 0; i < 4; i++)
-            out->positionAndSize.push_back(positionAndSize[i]);
+            out->positionAndSize[i] = positionAndSize[i];
     }
 
     void open(open_in *in, open_out *out)
@@ -105,7 +105,7 @@ public:
         sim->getText(in->handle, &text, &positionAndSize[0]);
         out->text = text.toStdString();
         for(int i = 0; i < 4; i++)
-            out->positionAndSize.push_back(positionAndSize[i]);
+            out->positionAndSize[i] = positionAndSize[i];
     }
 
     void show(show_in *in, show_out *out)
@@ -118,7 +118,7 @@ public:
         int positionAndSize[4];
         sim->close(in->handle, &positionAndSize[0]);
         for(int i = 0; i < 4; i++)
-            out->positionAndSize.push_back(positionAndSize[i]);
+            out->positionAndSize[i] = positionAndSize[i];
     }
 
     // C API:
